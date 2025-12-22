@@ -25,3 +25,4 @@ Emotional triggers and fear evocation (e.g., uncertainty, incident, believe)
 Creating urgency or importance (e.g., significant, reported, investigating)
 
 References to technology and progress (e.g., technological, advancement)
+Linkedin: https://www.linkedin.com/in/mohammed-al-tameemi-506a8a390/
